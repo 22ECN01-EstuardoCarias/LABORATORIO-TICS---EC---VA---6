@@ -1,0 +1,96 @@
+ <!-- CSS -->
+    <style>
+        /* Color y estilo general*/
+        :root {
+            --color-principal: #1f2022; /* Gris oscuro elegante */
+            --color-acento: #00d2ff; /* Azul eléctrico */
+            --color-texto: #555555;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif; /* Tipografía */
+            scroll-behavior: smooth; /* Efecto para navegar por el menú */
+        }
+
+        /* Personalización de utilidades */
+        .text-acento {
+            color: var(--color-acento) !important;
+        }
+
+        .bg-acento {
+            background-color: var(--color-acento) !important;
+            color: #000;
+        }
+
+        .titulo-seccion {
+            color: var(--color-principal);
+            position: relative;
+            display: inline-block;
+        }
+
+        /* Línea decorativa que se ve debajo de los títulos */
+        .titulo-seccion::after {
+            content: "";
+            width: 50%;
+            height: 3px;
+            background-color: var(--color-acento);
+            position: absolute;
+            bottom: -10px;
+            left: 25%;
+        }
+
+        /* HERO (Banner Principal) */
+        .hero-section {
+            /* Fondo con un oscuro para que el texto resalte */
+            background: linear-gradient(rgba(10, 10, 10, 0.8), rgba(10, 10, 10, 0.8)), 
+                        url('https://images.unsplash.com/photo-1626785774573-4b799315345d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* Efecto básico */
+            min-height: 85vh; /* Ocupa el 85% de pantalla visible */
+        }
+
+        /* BOTONES PERSONALIZADOS */
+        .btn-custom {
+            background-color: var(--color-acento);
+            color: #111;
+            border: 2px solid var(--color-acento);
+            transition: all 0.3s ease; /* Transición suave */
+        }
+
+        .btn-custom:hover {
+            background-color: transparent;
+            color: var(--color-acento);
+        }
+
+        /* EFECTOS HOVER EN TARJETAS (Interactividad con los Usuarios) */
+        .tarjeta-servicio {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid transparent;
+        }
+
+        .tarjeta-servicio:hover {
+            transform: translateY(-10px); /* La tarjeta se eleva */
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+            border-top: 4px solid var(--color-acento); /* Aparece línea azul arriba */
+        }
+
+        /* DETALLES CARRUSEL */
+        .carousel-item img {
+            object-fit: cover;
+            height: 500px; /* Altura fija para que no brinque el diseño */
+        }
+
+        /* Ajustes para celulares (Pantallas pequeñas) */
+        @media (max-width: 768px) {
+            .hero-section {
+                min-height: 100vh;
+            }
+            .display-3 {
+                font-size: 2.5rem; /* Título más pequeño en celular */
+            }
+            .carousel-item img {
+                height: 300px; /* Carrusel más bajito en celular */
+            }
+        }
+    </style>
